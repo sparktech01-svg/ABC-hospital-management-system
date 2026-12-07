@@ -12,7 +12,12 @@ export function createApp({ supabase, config }) {
   app.use(
     cors({
       origin(origin, callback) {
-        if (!origin || config.corsOrigins.includes(origin) || config.corsOrigins.includes("*")) {
+        if (
+          !origin ||
+          config.corsOrigins.includes(origin) ||
+          config.corsOrigins.includes("*") ||
+          (process.env.VERCEL && /^https:\/\/[a-z0-9-]+\.vercel\.app$/i.test(origin))
+        ) {
           callback(null, true);
           return;
         }
