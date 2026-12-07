@@ -1,0 +1,14 @@
+{
+  "name": "abc-hospital-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ABC Hospital Management System (ABC HMS) - Independent Hospital Management System with MediRelay REST Integration",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  }
+}

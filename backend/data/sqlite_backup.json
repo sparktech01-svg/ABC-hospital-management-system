@@ -1,0 +1,480 @@
+{
+  "exported_at": "2026-12-05T18:03:15.216Z",
+  "patients": [
+    {
+      "id": 1,
+      "hospital_patient_id": "ABC-PAT-1001",
+      "medi_relay_id": null,
+      "medi_relay_matching_method": null,
+      "medi_relay_verified_by": null,
+      "medi_relay_verification_notes": null,
+      "medi_relay_linked_at": null,
+      "full_name": "Ananya Krishnamurthy",
+      "date_of_birth": "1986-05-14",
+      "gender": "Female",
+      "mobile_number": "9845011122",
+      "email": "ananya.k@example.org",
+      "address": "42 Indiranagar 100ft Road",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pin_code": "560038",
+      "blood_group": "O+",
+      "emergency_contact_name": "Vikram Krishnamurthy",
+      "emergency_contact_relation": "Spouse",
+      "emergency_contact_number": "9845011123",
+      "emergency_info": "Hypothyroidism (controlled on levothyroxine)",
+      "known_allergies": "Penicillin",
+      "created_at": "2026-12-05 15:13:38",
+      "updated_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 2,
+      "hospital_patient_id": "ABC-PAT-1002",
+      "medi_relay_id": null,
+      "medi_relay_matching_method": null,
+      "medi_relay_verified_by": null,
+      "medi_relay_verification_notes": null,
+      "medi_relay_linked_at": null,
+      "full_name": "Siddharth Kulkarni",
+      "date_of_birth": "1979-09-02",
+      "gender": "Male",
+      "mobile_number": "9822033445",
+      "email": "siddharth.k@example.org",
+      "address": "18 Law College Road, Deccan Gymkhana",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pin_code": "411004",
+      "blood_group": "B+",
+      "emergency_contact_name": "Priya Kulkarni",
+      "emergency_contact_relation": "Spouse",
+      "emergency_contact_number": "9822033446",
+      "emergency_info": "Stage 1 Hypertension, Dyslipidemia",
+      "known_allergies": "None",
+      "created_at": "2026-12-05 15:13:38",
+      "updated_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 3,
+      "hospital_patient_id": "ABC-PAT-1003",
+      "medi_relay_id": null,
+      "medi_relay_matching_method": null,
+      "medi_relay_verified_by": null,
+      "medi_relay_verification_notes": null,
+      "medi_relay_linked_at": null,
+      "full_name": "Farhan Siddiqui",
+      "date_of_birth": "1994-01-27",
+      "gender": "Male",
+      "mobile_number": "9811099887",
+      "email": "farhan.s@example.org",
+      "address": "71 Park Circus Avenue",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pin_code": "700017",
+      "blood_group": "A+",
+      "emergency_contact_name": "Zoya Siddiqui",
+      "emergency_contact_relation": "Sister",
+      "emergency_contact_number": "9811099888",
+      "emergency_info": "History of bronchial asthma (mild intermittent)",
+      "known_allergies": "Aspirin, Dust",
+      "created_at": "2026-12-05 15:13:38",
+      "updated_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 4,
+      "hospital_patient_id": "ABC-PAT-1004",
+      "medi_relay_id": null,
+      "medi_relay_matching_method": null,
+      "medi_relay_verified_by": null,
+      "medi_relay_verification_notes": null,
+      "medi_relay_linked_at": null,
+      "full_name": "Lakshmi Narayanan",
+      "date_of_birth": "1968-11-08",
+      "gender": "Female",
+      "mobile_number": "9444012345",
+      "email": "lakshmi.n@example.org",
+      "address": "9 Besant Nagar 4th Main Road",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pin_code": "600090",
+      "blood_group": "AB+",
+      "emergency_contact_name": "Karthik Narayanan",
+      "emergency_contact_relation": "Son",
+      "emergency_contact_number": "9444012346",
+      "emergency_info": "Type 2 Diabetes Mellitus, Osteoarthritis knees",
+      "known_allergies": "Sulfa drugs",
+      "created_at": "2026-12-05 15:13:38",
+      "updated_at": "2026-12-05 15:13:38"
+    }
+  ],
+  "consultations": [
+    {
+      "id": 1,
+      "patient_id": 1,
+      "doctor_name": "Dr. Meera Nair",
+      "consultation_date": "2026-11-20",
+      "symptoms": "Morning fatigue, mild weight gain over 3 months",
+      "diagnosis": "Subclinical Hypothyroidism - Medication Titration",
+      "description": "BP 118/76 mmHg, Pulse 72 bpm, thyroid non-tender on palpation. Reviewed recent TSH trend.",
+      "treatment_advice": "Adjust Levothyroxine to 75 mcg OD before breakfast.",
+      "follow_up_recommendation": "Repeat Thyroid Profile in 8 weeks.",
+      "next_appointment_date": "2027-01-15",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 2,
+      "patient_id": 2,
+      "doctor_name": "Dr. Arvind Deshpande",
+      "consultation_date": "2026-11-26",
+      "symptoms": "Occasional occipital headache, routine cardiac follow-up",
+      "diagnosis": "Essential Hypertension & Mixed Dyslipidemia",
+      "description": "BP 138/86 mmHg, Pulse 78 bpm, normal S1/S2 heart sounds, lungs clear bilaterally.",
+      "treatment_advice": "Continue Telmisartan 40mg OD, initiate Rosuvastatin 10mg HS, low-sodium diet.",
+      "follow_up_recommendation": "Home BP chart review and lipid panel in 6 weeks.",
+      "next_appointment_date": "2027-01-07",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 3,
+      "patient_id": 3,
+      "doctor_name": "Dr. Suman Chatterjee",
+      "consultation_date": "2026-12-01",
+      "symptoms": "Dry cough and wheezing after weather change for 5 days",
+      "diagnosis": "Acute Exacerbation of Mild Persistent Asthma",
+      "description": "SpO2 97% on room air, RR 20/min, scattered bilateral expiratory rhonchi.",
+      "treatment_advice": "Budesonide/Formoterol inhaler BD, Montelukast HS for 14 days.",
+      "follow_up_recommendation": "Review inhaler technique after 2 weeks.",
+      "next_appointment_date": "2026-12-15",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 4,
+      "patient_id": 4,
+      "doctor_name": "Dr. Raghavan Iyer",
+      "consultation_date": "2026-12-02",
+      "symptoms": "Right knee stiffness on climbing stairs, routine diabetes check",
+      "diagnosis": "Controlled Type 2 Diabetes & Early Knee Osteoarthritis",
+      "description": "BP 126/80 mmHg, mild crepitus right knee without effusion, foot monofilament sensation intact.",
+      "treatment_advice": "Continue Metformin 500mg BD, physiotherapy quadriceps strengthening exercises.",
+      "follow_up_recommendation": "Orthopedic & HbA1c review in 3 months.",
+      "next_appointment_date": "2027-03-02",
+      "created_at": "2026-12-05 15:13:38"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": 1,
+      "patient_id": 1,
+      "doctor_name": "Dr. Meera Nair",
+      "prescription_date": "2026-11-20",
+      "notes": "Take thyroid tablet on an empty stomach 45 minutes prior to coffee/breakfast.",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 2,
+      "patient_id": 2,
+      "doctor_name": "Dr. Arvind Deshpande",
+      "prescription_date": "2026-11-26",
+      "notes": "Maintain 30 minutes daily brisk walking and limit dietary salt < 5g/day.",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 3,
+      "patient_id": 3,
+      "doctor_name": "Dr. Suman Chatterjee",
+      "prescription_date": "2026-12-01",
+      "notes": "Rinse mouth thoroughly with water after every inhaler dose.",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 4,
+      "patient_id": 4,
+      "doctor_name": "Dr. Raghavan Iyer",
+      "prescription_date": "2026-12-02",
+      "notes": "Avoid prolonged squatting; apply warm compress before physiotherapy.",
+      "created_at": "2026-12-05 15:13:38"
+    }
+  ],
+  "prescription_medicines": [
+    {
+      "id": 1,
+      "prescription_id": 1,
+      "medicine_name": "Levothyroxine Sodium",
+      "dosage": "75 mcg",
+      "frequency": "Once daily",
+      "morning": 1,
+      "afternoon": 0,
+      "night": 0,
+      "food_instruction": "Empty stomach",
+      "duration": "60 days",
+      "instructions": "Avoid calcium or iron supplements within 4 hours"
+    },
+    {
+      "id": 2,
+      "prescription_id": 1,
+      "medicine_name": "Cholecalciferol (Vitamin D3)",
+      "dosage": "60000 IU",
+      "frequency": "Once weekly",
+      "morning": 1,
+      "afternoon": 0,
+      "night": 0,
+      "food_instruction": "After breakfast",
+      "duration": "8 weeks",
+      "instructions": "Take every Sunday morning"
+    },
+    {
+      "id": 3,
+      "prescription_id": 2,
+      "medicine_name": "Telmisartan",
+      "dosage": "40 mg",
+      "frequency": "Once daily",
+      "morning": 1,
+      "afternoon": 0,
+      "night": 0,
+      "food_instruction": "Before breakfast",
+      "duration": "45 days",
+      "instructions": "Do not skip doses"
+    },
+    {
+      "id": 4,
+      "prescription_id": 2,
+      "medicine_name": "Rosuvastatin",
+      "dosage": "10 mg",
+      "frequency": "Once at night",
+      "morning": 0,
+      "afternoon": 0,
+      "night": 1,
+      "food_instruction": "After dinner",
+      "duration": "45 days",
+      "instructions": "Report unexplained muscle pain"
+    },
+    {
+      "id": 5,
+      "prescription_id": 3,
+      "medicine_name": "Budesonide + Formoterol DPI",
+      "dosage": "200/6 mcg",
+      "frequency": "Twice daily",
+      "morning": 1,
+      "afternoon": 0,
+      "night": 1,
+      "food_instruction": "Anytime",
+      "duration": "30 days",
+      "instructions": "1 puff morning, 1 puff night"
+    },
+    {
+      "id": 6,
+      "prescription_id": 3,
+      "medicine_name": "Montelukast",
+      "dosage": "10 mg",
+      "frequency": "Once at night",
+      "morning": 0,
+      "afternoon": 0,
+      "night": 1,
+      "food_instruction": "After dinner",
+      "duration": "14 days",
+      "instructions": "Take at bedtime"
+    },
+    {
+      "id": 7,
+      "prescription_id": 4,
+      "medicine_name": "Metformin SR",
+      "dosage": "500 mg",
+      "frequency": "Twice daily",
+      "morning": 1,
+      "afternoon": 0,
+      "night": 1,
+      "food_instruction": "After food",
+      "duration": "90 days",
+      "instructions": "Swallow whole with water"
+    }
+  ],
+  "lab_reports": [
+    {
+      "id": 1,
+      "patient_id": 1,
+      "test_name": "Thyroid Function Test & Vitamin D",
+      "laboratory_name": "ABC Hospital Central Clinical Laboratory",
+      "report_date": "2026-11-19",
+      "results_summary": "Mildly elevated TSH with borderline Vitamin D insufficiency.",
+      "verified_by": "Dr. Harish Menon, MD Pathology",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 2,
+      "patient_id": 2,
+      "test_name": "Fasting Lipid Profile & Renal Function",
+      "laboratory_name": "ABC Hospital Central Clinical Laboratory",
+      "report_date": "2026-11-25",
+      "results_summary": "Elevated LDL cholesterol and triglycerides; renal parameters normal.",
+      "verified_by": "Dr. Harish Menon, MD Pathology",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 3,
+      "patient_id": 3,
+      "test_name": "Complete Blood Count (CBC) & Absolute Eosinophil Count",
+      "laboratory_name": "ABC Hospital Central Clinical Laboratory",
+      "report_date": "2026-12-01",
+      "results_summary": "Mild eosinophilia consistent with allergic airway hyperreactivity.",
+      "verified_by": "Dr. Harish Menon, MD Pathology",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 4,
+      "patient_id": 4,
+      "test_name": "HbA1c & Fasting Glucose",
+      "laboratory_name": "ABC Hospital Central Clinical Laboratory",
+      "report_date": "2026-12-02",
+      "results_summary": "Well-controlled glycemic status on current therapy.",
+      "verified_by": "Dr. Harish Menon, MD Pathology",
+      "created_at": "2026-12-05 15:13:38"
+    }
+  ],
+  "lab_report_parameters": [
+    {
+      "id": 1,
+      "lab_report_id": 1,
+      "parameter_name": "TSH",
+      "measured_value": "6.4",
+      "unit": "mIU/L",
+      "reference_range": "0.4 - 4.2",
+      "abnormal_flag": "high"
+    },
+    {
+      "id": 2,
+      "lab_report_id": 1,
+      "parameter_name": "Free T4",
+      "measured_value": "1.08",
+      "unit": "ng/dL",
+      "reference_range": "0.8 - 1.8",
+      "abnormal_flag": "normal"
+    },
+    {
+      "id": 3,
+      "lab_report_id": 1,
+      "parameter_name": "25-OH Vitamin D",
+      "measured_value": "18.5",
+      "unit": "ng/mL",
+      "reference_range": "30 - 100",
+      "abnormal_flag": "low"
+    },
+    {
+      "id": 4,
+      "lab_report_id": 2,
+      "parameter_name": "Total Cholesterol",
+      "measured_value": "234",
+      "unit": "mg/dL",
+      "reference_range": "< 200",
+      "abnormal_flag": "high"
+    },
+    {
+      "id": 5,
+      "lab_report_id": 2,
+      "parameter_name": "LDL Cholesterol",
+      "measured_value": "152",
+      "unit": "mg/dL",
+      "reference_range": "< 100",
+      "abnormal_flag": "high"
+    },
+    {
+      "id": 6,
+      "lab_report_id": 2,
+      "parameter_name": "Triglycerides",
+      "measured_value": "184",
+      "unit": "mg/dL",
+      "reference_range": "< 150",
+      "abnormal_flag": "high"
+    },
+    {
+      "id": 7,
+      "lab_report_id": 2,
+      "parameter_name": "Serum Creatinine",
+      "measured_value": "0.94",
+      "unit": "mg/dL",
+      "reference_range": "0.7 - 1.3",
+      "abnormal_flag": "normal"
+    },
+    {
+      "id": 8,
+      "lab_report_id": 3,
+      "parameter_name": "Hemoglobin",
+      "measured_value": "14.6",
+      "unit": "g/dL",
+      "reference_range": "13.0 - 17.0",
+      "abnormal_flag": "normal"
+    },
+    {
+      "id": 9,
+      "lab_report_id": 3,
+      "parameter_name": "Total WBC Count",
+      "measured_value": "8900",
+      "unit": "/cumm",
+      "reference_range": "4000 - 11000",
+      "abnormal_flag": "normal"
+    },
+    {
+      "id": 10,
+      "lab_report_id": 3,
+      "parameter_name": "Absolute Eosinophil Count",
+      "measured_value": "620",
+      "unit": "cells/uL",
+      "reference_range": "40 - 440",
+      "abnormal_flag": "high"
+    },
+    {
+      "id": 11,
+      "lab_report_id": 4,
+      "parameter_name": "HbA1c",
+      "measured_value": "6.6",
+      "unit": "%",
+      "reference_range": "4.0 - 5.6 (Target < 7.0)",
+      "abnormal_flag": "high"
+    },
+    {
+      "id": 12,
+      "lab_report_id": 4,
+      "parameter_name": "Fasting Plasma Glucose",
+      "measured_value": "112",
+      "unit": "mg/dL",
+      "reference_range": "70 - 100",
+      "abnormal_flag": "high"
+    }
+  ],
+  "imaging_reports": [
+    {
+      "id": 1,
+      "patient_id": 1,
+      "imaging_type": "Ultrasound Neck / Thyroid",
+      "imaging_date": "2026-11-19",
+      "radiologist_name": "Dr. Ritu Sharma",
+      "report_text": "Thyroid gland normal in size and echotexture. No discrete nodules or cervical lymphadenopathy.",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 2,
+      "patient_id": 2,
+      "imaging_type": "2D Echocardiography & Chest X-Ray",
+      "imaging_date": "2026-11-25",
+      "radiologist_name": "Dr. K. Venkatraman",
+      "report_text": "Normal LV systolic function (LVEF 62%), mild concentric LV hypertrophy. Chest X-ray lung fields clear.",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 3,
+      "patient_id": 3,
+      "imaging_type": "Chest X-Ray PA View",
+      "imaging_date": "2026-12-01",
+      "radiologist_name": "Dr. Ritu Sharma",
+      "report_text": "Mild hyperinflation noted. No focal consolidation, pneumothorax, or pleural effusion.",
+      "created_at": "2026-12-05 15:13:38"
+    },
+    {
+      "id": 4,
+      "patient_id": 4,
+      "imaging_type": "X-Ray Right Knee AP/Lateral (Standing)",
+      "imaging_date": "2026-12-02",
+      "radiologist_name": "Dr. K. Venkatraman",
+      "report_text": "Mild medial joint space narrowing and small marginal osteophytes consistent with Kellgren-Lawrence Grade 2 osteoarthritis.",
+      "created_at": "2026-12-05 15:13:38"
+    }
+  ]
+}
